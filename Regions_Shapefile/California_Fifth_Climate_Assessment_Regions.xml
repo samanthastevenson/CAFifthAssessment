@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><metadata>
+    <idinfo>
+        <citation>
+            <citeinfo>
+                <origin/>
+                <pubdate>20240715</pubdate>
+                <title>California's Fifth Climate Assessment Regions</title>
+                <geoform>vector digital data</geoform>
+            </citeinfo>
+        </citation>
+        <descript>
+            <abstract>California's Fifth Climate Assessment Regions. These were developed starting with region shapes from California's Fourth Climate Assessment. Changes were made to the Los Angeles, Inland South, Central Coast and Sierra Nevada regions. The shapes were derived from 2021 TIGER/Line County shapes. Those were merged were needed and split in other cases. The off shore jurisdictional boundary was taken from BOEM SLA/SSB data: https://metadata.boem.gov/geospatial/OCS_SubmergedLandsActBoundary_PacificRegion_WC_NAD83.xml</abstract>
+            <purpose>Regions for California's Fifth Climate Assessment used by report teams and for other related works.</purpose>
+        </descript>
+        <status>
+            <update>None planned</update>
+        </status>
+        <spdom>
+            <bounding>
+                <westbc>-124.535151</westbc>
+                <eastbc>-114.131222</eastbc>
+                <northbc>42.009509</northbc>
+                <southbc>32.530678</southbc>
+            </bounding>
+        </spdom>
+        <keywords>
+            <theme>
+                <themekt>None</themekt>
+                <themekey>Climate Change</themekey>
+                <themekey>Planning</themekey>
+            </theme>
+            <theme>
+                <themekt>ISO 19115 Topic Categories</themekt>
+                <themekey>planningCadastre</themekey>
+                <themekey>geoscientificInformation</themekey>
+                <themekey>environment</themekey>
+                <themekey>climatologyMeteorologyAtmosphere</themekey>
+                <themekey>boundaries</themekey>
+            </theme>
+        </keywords>
+        <accconst>None</accconst>
+        <useconst>No limitations</useconst>
+        <datacred>California Governor's Office of Land Use and Climate Innovation (formerly Office of Planning and Research)</datacred>
+        <native>Esri ArcGIS 13.3.0.52636</native>
+    </idinfo>
+    <spdoinfo>
+        <direct>Vector</direct>
+        <ptvctinf>
+            <sdtsterm>
+                <sdtstype>GT-polygon composed of chains</sdtstype>
+                <ptvctcnt>0</ptvctcnt>
+            </sdtsterm>
+        </ptvctinf>
+    </spdoinfo>
+    <eainfo>
+        <detailed>
+            <enttyp>
+                <enttypl>California Fifth Climate Assessment Regions</enttypl>
+                <enttypd>Regions</enttypd>
+            </enttyp>
+            <attr>
+                <attrlabl>OBJECTID</attrlabl>
+                <attrdef>Internal feature number.</attrdef>
+                <attrdefs>Esri</attrdefs>
+                <attrdomv>
+                                        
+                    <udom>Sequential unique whole numbers that are automatically generated.</udom>
+                                    
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>Shape</attrlabl>
+                <attrdef>Feature geometry.</attrdef>
+                <attrdefs>Esri</attrdefs>
+                <attrdomv>
+                                        
+                    <udom>Coordinates defining the features.</udom>
+                                    
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>NAME</attrlabl>
+                <attrdef>Name of Region</attrdef>
+                <attrdefs>California Office of Land Use and Climate Innovation</attrdefs>
+            </attr>
+            <attr>
+                <attrlabl>COUNTYFP</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>COUNTYNS</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>GEOID</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>NAME</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>NAMELSAD</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>LSAD</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>CLASSFP</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>MTFCC</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>CSAFP</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>CBSAFP</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>METDIVFP</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>FUNCSTAT</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>ALAND</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>AWATER</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>INTPTLAT</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>INTPTLON</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>GEOID_Data</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>Shape_Length</attrlabl>
+                <attrdef>Length of feature in internal units.</attrdef>
+                <attrdefs>Esri</attrdefs>
+                <attrdomv>
+                                        
+                    <udom>Positive real numbers that are automatically generated.</udom>
+                                    
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>Shape_Area</attrlabl>
+                <attrdef>Area of feature in internal units squared.</attrdef>
+                <attrdefs>Esri</attrdefs>
+                <attrdomv>
+                                        
+                    <udom>Positive real numbers that are automatically generated.</udom>
+                                    
+                </attrdomv>
+            </attr>
+        </detailed>
+    </eainfo>
+    <metainfo>
+        <metd>20240715</metd>
+        <metc>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>California Governor's Office of Land Use and Climate Innovation</cntorg>
+                </cntorgp>
+            </cntinfo>
+        </metc>
+        <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+        <metstdv>FGDC-STD-001-1998</metstdv>
+        <mettc>local time</mettc>
+    </metainfo>
+</metadata>
